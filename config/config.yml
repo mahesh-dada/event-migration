@@ -1,0 +1,2 @@
+transformation:
+  sql_file: event-migration-project/sql/event.sql
